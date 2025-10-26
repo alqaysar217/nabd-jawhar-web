@@ -1,3 +1,52 @@
 {
-  "placeholderImages": []
+  "placeholderImages": [
+    {
+      "id": "nurse-1",
+      "description": "A female nurse smiling",
+      "imageUrl": "https://images.unsplash.com/photo-1757125736482-328a3cdd9743?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxmZW1hbGUlMjBudXJzZXxlbnwwfHx8fDE3NjE1MDE4MTN8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "female nurse"
+    },
+    {
+      "id": "nurse-2",
+      "description": "A male nurse looking professional",
+      "imageUrl": "https://images.unsplash.com/photo-1730597842283-943c7986ee2c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxtYWxlJTIwbnVyc2V8ZW58MHx8fHwxNzYxNTAxODEzfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "male nurse"
+    },
+    {
+      "id": "nurse-3",
+      "description": "An experienced female nurse",
+      "imageUrl": "https://images.unsplash.com/photo-1651008376811-b90baee60c1f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxudXJzZSUyMHBvcnRyYWl0fGVufDB8fHx8MTc2MTQ5MzA1OXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "nurse portrait"
+    },
+    {
+      "id": "nurse-4",
+      "description": "A young male nurse",
+      "imageUrl": "https://images.unsplash.com/photo-1603298624547-e38905ce21d7?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxkb2N0b3IlMjBzbWlsaW5nfGVufDB8fHx8MTc2MTQ1NTk4Mnww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "doctor smiling"
+    },
+    {
+      "id": "user-1",
+      "description": "A satisfied user",
+      "imageUrl": "https://images.unsplash.com/photo-1623184663110-89ba5b565eb6?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxtYW4lMjBzbWlsaW5nfGVufDB8fHx8MTc2MTQ2NjAxN3ww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "man smiling"
+    },
+    {
+      "id": "user-2",
+      "description": "Another happy customer",
+      "imageUrl": "https://images.unsplash.com/photo-1609505848912-b7c3b8b4beda?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHx3b21hbiUyMHBvcnRyYWl0fGVufDB8fHx8MTc2MTQ5MDEzNHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "woman portrait"
+    },
+    {
+      "id": "user-3",
+      "description": "A user giving a testimonial",
+      "imageUrl": "https://images.unsplash.com/photo-1542596594-649edbc13630?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxwZXJzb24lMjBoYXBweXxlbnwwfHx8fDE3NjE0MDY1OTd8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "person happy"
+    },
+    {
+      "id": "hero-background",
+      "description": "A calm and professional medical setting",
+      "imageUrl": "https://images.unsplash.com/photo-1587556930799-8dca6fad6d41?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxob21lJTIwY2FyZXxlbnwwfHx8fDE3NjEzOTUzMjh8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "home care"
+    }
+  ]
 }
